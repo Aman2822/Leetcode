@@ -1,6 +1,6 @@
 class Solution {
 public:
-    void dfs(int node , vector<int>& visited , vector<vector<int>>& adj){
+    void dfs(int node , vector<int>& visited , vector<int> adj[]){
         visited[node] = 1;
 
         for(auto it : adj[node]){
@@ -16,7 +16,7 @@ public:
         int cnt = 0;
 
         //Change adjacency matrix to list;
-        vector<vector<int>> adj(n+1);
+        vector<int> adj[n+1];
 
         for(int i = 0 ; i < n ; i++){
             for(int j = 0 ; j < n ; j++){
